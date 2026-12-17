@@ -1,7 +1,3 @@
-<div align="center">
-
-<img src="public/icon.svg" alt="LIFE OS // RETRO-77 Icon" width="84" />
-
 # LIFE OS // RETRO-77
 
 **An Analog & Cartoon-Retro Personal Operating System for Daily Planning, Deep Study, Habits, Random Thoughts, and Indian + Fitness Nutrition.**
@@ -13,11 +9,7 @@
 ![Netlify Ready](https://img.shields.io/badge/Netlify-Functions_%2B_Blobs-14151B?style=for-the-badge&logo=netlify&logoColor=59AC99)
 ![SQLite](https://img.shields.io/badge/Local-node%3Asqlite-14151B?style=for-the-badge&logo=sqlite&logoColor=FCAB20)
 
-<br />
-
-<img src="docs/screenshots/overview.png" alt="LIFE OS RETRO-77 Overview Dashboard" width="100%" />
-
-</div>
+![LIFE OS RETRO-77 Overview Dashboard](docs/screenshots/overview.png)
 
 ---
 
@@ -32,36 +24,15 @@
 
 ## Screenshots
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>01 // OVERVIEW</strong><br />
-      <sub>Analog VU mission score gauge, local chronometer, daily planner & study telemetry, and Random Thoughts preview.</sub>
-      <br /><br />
-      <img src="docs/screenshots/overview.png" alt="01 Overview Dashboard" />
-    </td>
-    <td width="50%" valign="top">
-      <strong>02 // DAILY PLANNER</strong><br />
-      <sub>Priority to-do ledger, time-block schedule, Google Calendar iCal/OAuth sync, habit punch-cards, and Random Thoughts notepad.</sub>
-      <br /><br />
-      <img src="docs/screenshots/planner.png" alt="02 Daily Planner" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>03 // STUDY & SKILLS</strong><br />
-      <sub>Openable skill & subject workspaces with nested Topics &rarr; Sub-Topics, AI roadmap generator, and Analog Focus Tape Deck timer.</sub>
-      <br /><br />
-      <img src="docs/screenshots/study.png" alt="03 Study and Skills Workspace" />
-    </td>
-    <td width="50%" valign="top">
-      <strong>04 // FITNESS & CAL</strong><br />
-      <sub>Calorie, macro & hydration gauges, AI-first Indian & home-meal search (roti, dal, paneer, dosa, biryani), strength splits & cardio log.</sub>
-      <br /><br />
-      <img src="docs/screenshots/fitness.png" alt="04 Fitness and Nutrition Console" />
-    </td>
-  </tr>
-</table>
+| `01 // OVERVIEW` | `02 // DAILY PLANNER` |
+| :---: | :---: |
+| ![01 Overview Dashboard](docs/screenshots/overview.png) | ![02 Daily Planner](docs/screenshots/planner.png) |
+| Analog VU mission score gauge, local chronometer, daily planner & study telemetry, and Random Thoughts preview. | Priority to-do ledger, time-block schedule, Google Calendar iCal/OAuth sync, habit punch-cards, and Random Thoughts notepad. |
+
+| `03 // STUDY & SKILLS` | `04 // FITNESS & CAL` |
+| :---: | :---: |
+| ![03 Study and Skills Workspace](docs/screenshots/study.png) | ![04 Fitness and Nutrition Console](docs/screenshots/fitness.png) |
+| Openable skill & subject workspaces with nested Topics -> Sub-Topics, AI roadmap generator, and Analog Focus Tape Deck timer. | Calorie, macro & hydration gauges, AI-first Indian & home-meal search (roti, dal, paneer, dosa, biryani), strength splits & cardio log. |
 
 ---
 
