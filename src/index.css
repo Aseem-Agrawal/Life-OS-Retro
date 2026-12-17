@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-page: #14151B;
+    --bg-card: #1B1F2B;
+    --ink: #090A0F;
+    --divider: #2D324D;
+    --text-primary: #F4EFE6;
+    --text-secondary: #A3A09A;
+    --retro-red: #E7363C;
+    --retro-orange: #F56438;
+    --retro-yellow: #FCAB20;
+    --retro-teal: #59AC99;
+    --retro-blue: #3E446E;
+  }
+
+  html,
+  body {
+    background-color: #14151B;
+    color: #F4EFE6;
+    font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+    line-height: 1.55;
+  }
+
+  input,
+  textarea,
+  select {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+  }
+
+  input:focus,
+  textarea:focus,
+  select:focus,
+  button:focus-visible {
+    outline: 2px solid #FCAB20;
+    outline-offset: 2px;
+  }
+}
+
+.font-mono-retro {
+  font-family: 'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.retro-box {
+  background-color: #1B1F2B;
+  border: 2px solid #090A0F;
+  box-shadow: 4px 4px 0 #090A0F;
+}
+
+.retro-box-sm {
+  background-color: #1B1F2B;
+  border: 2px solid #090A0F;
+  box-shadow: 3px 3px 0 #090A0F;
+}
+
+.retro-btn {
+  border: 2px solid #090A0F;
+  box-shadow: 4px 4px 0 #090A0F;
+  transition: transform 80ms ease, box-shadow 80ms ease, background-color 120ms ease;
+}
+
+.retro-btn:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 #090A0F;
+}
+
+.retro-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: none;
+}
+
+.retro-input {
+  background-color: #14151B;
+  color: #F4EFE6;
+  border: 2px solid #090A0F;
+  box-shadow: inset 2px 2px 0 #090A0F;
+}
+
+.retro-input::placeholder {
+  color: #6E6C68;
+}
+
+.retro-stamp {
+  font-family: 'Space Mono', monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  border: 2px dashed currentColor;
+  transform: rotate(-3deg);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.dotted-leader {
+  flex: 1 1 auto;
+  border-bottom: 2px dotted #2D324D;
+  margin: 0 0.6rem;
+  min-width: 1rem;
+  transform: translateY(-4px);
+}
+
+/* Subtle analog paper-dot grid background texture (pure CSS, no blur/glow) */
+.analog-grid-bg {
+  background-image: radial-gradient(#2D324D 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Custom retro scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #14151B;
+  border-left: 2px solid #090A0F;
+}
+::-webkit-scrollbar-thumb {
+  background: #2D324D;
+  border: 2px solid #090A0F;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #F56438;
+}
