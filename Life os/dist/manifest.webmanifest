@@ -1,0 +1,17 @@
+{
+  "name": "LIFE OS // RETRO-77",
+  "short_name": "LIFE OS",
+  "description": "Dark 1970s Analog Personal Operating System — Planner, Random Thoughts, Study & Fitness.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#14151B",
+  "theme_color": "#14151B",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
